@@ -1,4 +1,4 @@
 utilisateurs (users)
-* 
+* [GET /users]()
 
 
