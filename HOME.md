@@ -7,3 +7,5 @@ Voici les services proposés par l'api:
 * Les utilisateurs inscrits sur le serveur (users)
 * Le moteur d'envoie de courriel (mail)
 
+Utilise le port 5002.
+
