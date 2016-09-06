@@ -11,17 +11,17 @@ Voici les services proposés par l'api:
 Se positionner dans le dossier b-api et ouvrir une console.
 
 ### Test
-Lance une série de test unitaire sur les fonctionnalités de l'api.
+Lance une série de test unitaire sur les fonctionnalités de l'api.<br>
 `npm test`
 
 ### Rapport
-Lance un rapport HTML des tests unitaire. Ce rapprt se trouve dans b-api/test/raport.html
+Lance un rapport HTML des tests unitaire. Ce rapprt se trouve dans b-api/test/raport.html.<br>
 `npm run rapport`
 
 ### Développement
-Lance le serveur en mode développement.
+Lance le serveur en mode développement.<br>
 `npm run debug`
 
 ### Production
-Lance le server en mode production
+Lance le server en mode production.<br>
 `npm start`
