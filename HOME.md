@@ -14,6 +14,10 @@ Se positionner dans le dossier b-api et ouvrir une console.
 Lance une série de test unitaire sur les fonctionnalités de l'api
 `npm test`
 
+### Rapport
+Lance un rapport HTML des tests unitaire. Ce rapprt se trouve dans b-api/test/raport.html
+`npm run rapport`
+
 ### Développement
 Lance le serveur en mode développement.
 `npm run debug`
