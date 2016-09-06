@@ -11,7 +11,7 @@ Voici les services proposés par l'api:
 Se positionner dans le dossier b-api et ouvrir une console.
 
 ### Test
-Lance une série de test unitaire sur les fonctionnalités de l'api
+Lance une série de test unitaire sur les fonctionnalités de l'api.
 `npm test`
 
 ### Rapport
