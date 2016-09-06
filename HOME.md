@@ -7,5 +7,17 @@ Voici les services proposés par l'api:
 * Les utilisateurs inscrits sur le serveur (users)
 * Le moteur d'envoie de courriel (mail)
 
-Utilise le port 5002.
+## Options via npm
+Se positionner dans le dossier b-api et ouvrir une console.
 
+### Test
+Lance une série de test unitaire sur les fonctionnalités de l'api
+`npm test`
+
+### Développement
+Lance le serveur en mode développement.
+`npm run debug`
+
+### Production
+Lance le server en mode production
+`npm start`
