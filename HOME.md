@@ -19,9 +19,9 @@ Lance un rapport HTML des tests unitaire. Ce rapprt se trouve dans b-api/test/ra
 `npm run rapport`
 
 ### Développement
-Lance le serveur en mode développement.<br>
+Lance le serveur en mode développement. Port utilisé : 5012<br>
 `npm run debug`
 
 ### Production
-Lance le server en mode production.<br>
+Lance le server en mode production. Port utilisé : 5002<br>
 `npm start`
